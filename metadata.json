@@ -1,0 +1,6 @@
+{
+  "name": "AdEarn Wallet",
+  "description": "Earn money by viewing ads, purchase dynamic subscription plans to boost your multiplier, manage your wallet, and configure everything through an integrated administration console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
